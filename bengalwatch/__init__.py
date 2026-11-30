@@ -1,0 +1,1 @@
+"""BengalWatch disaster intelligence prototype."""
