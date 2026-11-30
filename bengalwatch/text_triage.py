@@ -1,7 +1,7 @@
 """Transparent keyword-based bilingual disaster report triage prototype."""
 
 KEYWORDS = {
-    "flood": ["flood", "waterlogging", "inundation", "বন্য", "জলমগ্ন", "জল ঢুকছ", "প্লবন"],
+    ""flood": ["flood", "waterlogging", "inundation", "বন্য", "জলমগ্ন", "জল ঢুকছে", "প্লবন"]": [""flood": ["flood", "waterlogging", "inundation", "বন্য", "জলমগ্ন", "জল ঢুকছে", "প্লবন"]", "waterlogging", "inundation", "বন্য", "জলমগ্ন", "জল ঢুকছ", "প্লবন"],
     "cyclone": ["cyclone", "storm", "wind", "ঘূণিঝড়", "ঝড়", "প্রবল হাওযা"],
     "infrastructure_damage": ["bridge", "road", "embankment", "collapsed", "ভেঙে", "বধ", "রাস্ত"],
     "medical_emergency": ["injured", "hospital", "medicine", "আহত", "হাসপাতাল", "ওষুধ"],
